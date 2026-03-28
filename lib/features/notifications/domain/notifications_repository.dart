@@ -1,0 +1,5 @@
+import '../../../shared/models/notification_model.dart';
+
+abstract class NotificationsRepository {
+  Future<List<NotificationModel>> fetchNotifications();
+}
